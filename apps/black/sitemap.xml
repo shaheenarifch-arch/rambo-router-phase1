@@ -8,8 +8,14 @@
 </url>
 <url>
 <loc>https://black.getservices.ai/blog/</loc>
-<lastmod>2026-10-26</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://black.getservices.ai/blog/ai-board-meeting-preparation/</loc>
+<lastmod>2026-12-07</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
