@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Use AI for Board Meeting Preparation (2026) | BLACK</title>
+<meta name="description" content="A practical guide to AI for board meeting preparation: draft the board pack and minutes, rehearse director questions, cross-check numbers and keep data safe.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#050505">
+<meta name="author" content="Shaheen Arif">
+<link rel="canonical" href="https://black.getservices.ai/blog/ai-board-meeting-preparation/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="BLACK by GetServices.ai">
+<meta property="og:title" content="How to Use AI for Board Meeting Preparation (2026 Guide)">
+<meta property="og:description" content="A practical guide to AI for board meeting preparation: draft the board pack and minutes, rehearse director questions, cross-check numbers and keep data safe.">
+<meta property="og:url" content="https://black.getservices.ai/blog/ai-board-meeting-preparation/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1200&amp;h=630&amp;fit=crop&amp;q=80&amp;auto=format">
+<meta property="og:image:alt" content="Directors around a boardroom table during a board meeting">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<meta property="article:author" content="Shaheen Arif">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Use AI for Board Meeting Preparation (2026 Guide)">
+<meta name="twitter:description" content="A practical guide to AI for board meeting preparation: draft the board pack and minutes, rehearse director questions, cross-check numbers and keep data safe.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1200&amp;h=630&amp;fit=crop&amp;q=80&amp;auto=format">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/black.css?v=2">
+<style>
+/* Page styles copied from the BLACK blog template. Owner rule: no gold or yellow text on this page,
+   so every text colour that was gold in the template is ivory, white or platinum here. Gold stays only
+   on borders, backgrounds and the logo from the shared CSS. */
+nav.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 5%;background:rgba(5,5,5,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav.top .wordmark{text-decoration:none;color:var(--text)}
+.menu{display:flex;align-items:center;gap:22px}
+.menu a:not(.btn){color:var(--muted);text-decoration:none;font-size:14px}
+.menu a:not(.btn):hover,.menu a[aria-current]{color:#fff}
+.wrap{max-width:780px;margin:0 auto;padding:40px 16px 80px}
+.crumbs{font-size:13px;color:var(--dim);margin-bottom:22px}
+.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:#fff}
+.post-head h1{font-size:clamp(30px,5vw,46px);line-height:1.12;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
+.meta{color:var(--muted);font-size:14px;margin-bottom:34px}
+.article{font-size:17.5px;line-height:1.75;color:var(--text);overflow-wrap:break-word}
+.article p,.article ul,.article ol,.article dl,.article .table-wrap,.article pre{margin:0 0 20px}
+.article ul,.article ol{padding-left:22px}.article li{margin-bottom:8px}
+.article h2{font-size:clamp(24px,3.4vw,30px);line-height:1.25;color:#fff;margin:48px 0 16px;scroll-margin-top:90px}
+.article h3{font-size:20px;margin:30px 0 10px;scroll-margin-top:90px;color:#fff}
+.article a{color:#e4e7eb;text-decoration:underline;text-decoration-color:rgba(228,231,235,.5);text-underline-offset:3px}
+.article a:hover{color:#fff;text-decoration-color:#fff}
+.article strong{color:#fff}
+.lede{font-size:20px;color:var(--text)}
+.help-note{font-size:15.5px;color:#c4c8ce;border-left:3px solid rgba(255,255,255,.28);padding:4px 0 4px 14px}
+.answer-box,.toc,.cta{border:1px solid var(--line-gold,rgba(227,196,107,.35));border-radius:16px;background:linear-gradient(160deg,rgba(227,196,107,.08),rgba(255,255,255,.02));padding:22px 24px;margin:30px 0}
+.answer-box h2,.toc h2{margin:0 0 10px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.answer-box p{margin:0}
+.toc ol{margin:0;columns:2;column-gap:28px}.toc li{break-inside:avoid;font-size:15.5px}
+.toc a{color:var(--text);text-decoration:none}.toc a:hover{color:#fff;text-decoration:underline}
+.takeaways{border:1px solid var(--line);border-radius:16px;padding:20px 24px 6px;background:rgba(255,255,255,.02);margin:0 0 24px}
+.takeaways .box-title{margin:0 0 10px;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+caption{text-align:left;padding:12px 14px;color:#a3a8b0;font-size:13px}
+th,td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{color:#fff;font-weight:600}
+tbody th{color:#fff;font-weight:600}
+.article pre{background:#0d0e10;border:1px solid var(--line);border-radius:12px;padding:16px 18px;max-width:100%;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+.article pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14.5px;line-height:1.6;color:#e8eaed}
+.prompt-label{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#c4c8ce;margin:0 0 8px}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px;background:rgba(255,255,255,.02)}
+.faq summary{cursor:pointer;font-weight:600;color:#fff}
+.faq details p{margin:10px 0 0}
+.cta{text-align:center}.cta h2,.cta h3{margin-top:0}
+.cta-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
+.cta .btn{text-decoration:none}
+.article a.btn-gold{color:#0a0a0a}
+.article a.btn-ghost{color:var(--text)}
+.sources li{font-size:15px}
+.post-photo{margin:28px 0}
+.post-photo img{display:block;width:100%;max-width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.post-photo figcaption{font-size:.85rem;line-height:1.5;margin-top:8px;color:#b4b9c0;text-align:center}
+.post-photo figcaption a{color:inherit;text-decoration:underline}
+footer.site{border-top:1px solid var(--line);padding:28px 16px;text-align:center;color:var(--dim);font-size:14px}
+footer.site a{color:var(--muted)}
+@media (max-width:720px){.menu a:not(.btn){display:none}.toc ol{columns:1}.article{font-size:17px}.answer-box,.toc,.cta,.takeaways{padding:18px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://getservices.ai/#org", "name": "GetServices.ai", "url": "https://getservices.ai", "logo": "https://getservices.ai/airo-assets/images/logo/horizontal"}, {"@type": "BlogPosting", "@id": "https://black.getservices.ai/blog/ai-board-meeting-preparation/#article", "headline": "How to Use AI for Board Meeting Preparation (2026 Guide)", "description": "A practical guide to AI for board meeting preparation: draft the board pack and minutes, rehearse director questions, cross-check numbers and keep data safe.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "wordCount": 3371, "inLanguage": "en-US", "mainEntityOfPage": "https://black.getservices.ai/blog/ai-board-meeting-preparation/", "url": "https://black.getservices.ai/blog/ai-board-meeting-preparation/", "image": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1200&h=630&fit=crop&q=80&auto=format", "author": {"@type": "Person", "name": "Shaheen Arif"}, "publisher": {"@id": "https://getservices.ai/#org"}, "about": [{"@type": "Thing", "name": "Board meeting preparation"}, {"@type": "SoftwareApplication", "name": "BLACK", "url": "https://black.getservices.ai/", "applicationCategory": "BusinessApplication"}], "keywords": "AI for board meeting preparation, board pack AI, AI board report, AI meeting minutes for boards, board pack, board minutes, BLACK by GetServices.ai, RAMBO router, Executive Mode"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BLACK", "item": "https://black.getservices.ai/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://black.getservices.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Use AI for Board Meeting Preparation", "item": "https://black.getservices.ai/blog/ai-board-meeting-preparation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can AI prepare a board pack on its own?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI can draft summaries, commentary, the dashboard narrative and minutes, and check figures between papers. But every number must come from your own systems and be signed off by finance, and every recommendation must belong to a named person."}}, {"@type": "Question", "name": "Is it safe to put board papers into ChatGPT or Claude?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the plan. Consumer accounts may use chats for training unless you opt out, while OpenAI and Anthropic say business products are not used for training by default. Use only company-approved tools, share the minimum and check current terms."}}, {"@type": "Question", "name": "Can AI take minutes in a board meeting?", "acceptedAnswer": {"@type": "Answer", "text": "AI can turn the secretary's notes into draft minutes and an action log. Agree a board policy before using any recording tool, switch AI devices off for privileged discussions, and have the secretary and chair review every draft before the board approves it."}}, {"@type": "Question", "name": "What is the best AI for board meeting preparation?", "acceptedAnswer": {"@type": "Answer", "text": "No single model is best at everything, so send the same brief to two engines and compare. BLACK automates this: RAMBO routes each brief to the best-suited of Claude, GPT, Gemini, Perplexity and Grok, and Executive Mode compares up to three engines and flags disagreements."}}, {"@type": "Question", "name": "How much does BLACK cost for board preparation?", "acceptedAnswer": {"@type": "Answer", "text": "New accounts get 50 free credits. A Fast or Smart brief uses 1 credit, Deep 2 and Executive 3; failed briefs are free. Starter and Pro plans, and Enterprise on request, are on the BLACK pricing page."}}, {"@type": "Question", "name": "Does BLACK store my board papers?", "acceptedAnswer": {"@type": "Answer", "text": "BLACK's privacy page says briefs are passed to the AI providers to produce answers, under each provider's terms, and the gateway does not save briefs or answers to a database. Attached Excel or CSV files are read in your browser; only a compact summary is sent."}}]}]}</script>
+</head>
+<body>
+<nav class="top" aria-label="Main">
+  <a href="/" class="wordmark">BLACK<svg width="1em" height="1em" class="bk-logo" viewBox="0 0 64 64" role="img" aria-label="GetServices.ai"><defs><linearGradient id="bk-gold-nav" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64"><stop offset="0" stop-color="#fff4c8"/><stop offset=".45" stop-color="#e3c46b"/><stop offset="1" stop-color="#9a7414"/></linearGradient></defs><g stroke="url(#bk-gold-nav)" stroke-width="3.37"><line x1="32" y1="23.67" x2="32" y2="7.51"/><line x1="39.21" y1="27.84" x2="53.21" y2="19.76"/><line x1="39.21" y1="36.16" x2="53.21" y2="44.24"/><line x1="32" y1="40.33" x2="32" y2="56.49"/><line x1="24.79" y1="36.16" x2="10.79" y2="44.24"/><line x1="24.79" y1="27.84" x2="10.79" y2="19.76"/></g><g fill="url(#bk-gold-nav)"><circle cx="32" cy="7.51" r="5.51"/><circle cx="53.21" cy="19.76" r="5.51"/><circle cx="53.21" cy="44.24" r="5.51"/><circle cx="32" cy="56.49" r="5.51"/><circle cx="10.79" cy="44.24" r="5.51"/><circle cx="10.79" cy="19.76" r="5.51"/><path fill-rule="evenodd" d="M32,21.59 L41.01,26.8 L41.01,37.2 L32,42.41 L22.99,37.2 L22.99,26.8 Z M32,27.1 L36.24,29.55 L36.24,34.45 L32,36.9 L27.76,34.45 L27.76,29.55 Z"/></g></svg></a>
+  <div class="menu">
+    <a href="/#platform">Platform</a>
+    <a href="/#intelligence">Intelligence</a>
+    <a href="/blog/" aria-current="page">Blog</a>
+    <a href="/?unlock=1" class="btn btn-gold btn-sm">Unlock BLACK</a>
+  </div>
+</nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">BLACK</a> › <a href="/blog/">Blog</a> › <span aria-current="page">AI for board meeting preparation</span></nav>
+  <article>
+    <header class="post-head">
+      <h1>How to Use AI for Board Meeting Preparation (2026 Guide)</h1>
+      <p class="meta">By Shaheen Arif · <time datetime="2026-12-07">December 7, 2026</time> · 15 min read</p>
+    </header>
+    <div class="article">
+<aside class="answer-box" aria-label="Quick answer">
+  <h2>Quick answer</h2>
+  <p>Use AI for board meeting preparation as a drafting and checking assistant, not a decision-maker. Let it summarise long pre-reads, draft variance commentary and the one-page dashboard narrative, predict the questions directors will ask, cross-check figures between papers and turn the secretary's notes into draft minutes. Keep judgement, final sign-off on numbers and every legal or governance call with people, and only put board papers into AI tools your company has approved.</p>
+</aside>
+
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1067" alt="Empty boardroom with a long wooden table and glass walls" loading="eager" fetchpriority="high" decoding="async"><figcaption>Good board meetings are won in the week before anyone sits down. Photo: <a href="https://unsplash.com/@bchild311?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Benjamin Child</a> on <a href="https://unsplash.com/?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Unsplash</a></figcaption></figure>
+
+<p class="lede">A board meeting is won or lost in the week before it, and most of that week goes on reading, writing and checking. This guide shows CEOs, founders, CFOs, company secretaries and chairs of small and mid-size companies where AI saves real hours, where it adds risk, and how to keep board material confidential while you use it.</p>
+
+<section class="takeaways" aria-label="Key takeaways">
+  <p class="box-title">Key takeaways</p>
+  <ul>
+    <li>Work through the board pack section by section. AI drafts and checks; named people sign off.</li>
+    <li>The biggest time savings are first drafts and checks: summaries, variance commentary, the dashboard narrative, likely director questions and draft minutes.</li>
+    <li>Directors already use AI. In a June 2026 Diligent Institute survey of 104 US public company directors, 82 percent had used generative AI in board work, but only 6 percent reported a board-specific AI policy.</li>
+    <li>Consumer and business AI plans handle your data differently. Check training and retention settings before any board paper goes in.</li>
+    <li>Ask two AI engines and compare. Where they disagree is exactly where a human needs to look.</li>
+  </ul>
+</section>
+
+<p class="help-note"><strong>How to use this guide:</strong> copy the example prompts and swap the [bracketed] parts for your own details, then run the 7-day timeline and checklist before your next meeting.</p>
+
+<nav class="toc" aria-label="Contents">
+  <h2>In this guide</h2>
+  <ol>
+    <li><a href="#board-pack">What goes into a board pack?</a></li>
+    <li><a href="#where-ai-helps">Where AI helps most</a></li>
+    <li><a href="#director-questions">Rehearsing director questions</a></li>
+    <li><a href="#cross-check">Asking two engines, and where BLACK fits</a></li>
+    <li><a href="#minutes">AI meeting minutes for boards</a></li>
+    <li><a href="#never-delegate">What never to delegate</a></li>
+    <li><a href="#confidentiality">Confidentiality and data security</a></li>
+    <li><a href="#timeline">A 7-day prep timeline and checklist</a></li>
+    <li><a href="#faq">Frequently asked questions</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ol>
+</nav>
+
+<h2 id="board-pack">What goes into a board pack?</h2>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1785140629208-a069992af83b?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1785140629208-a069992af83b?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1785140629208-a069992af83b?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1785140629208-a069992af83b?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1785140629208-a069992af83b?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1065" alt="Two people reviewing a printed report with bar charts" loading="lazy" decoding="async"><figcaption>A board pack should lead with what changed and what you need the board to decide. Photo: <a href="https://unsplash.com/@invest_europe?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Invest Europe</a> on <a href="https://unsplash.com/?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Unsplash</a></figcaption></figure>
+<p>A board pack (or board book) is the set of papers directors receive before a meeting so they arrive ready to decide. Formats vary, but most packs share the same building blocks:</p>
+<ul>
+  <li><strong>Agenda.</strong> Items in order, each marked for decision, discussion or information.</li>
+  <li><strong>Last meeting's minutes and the action log.</strong> Open actions tracked to a named owner and date.</li>
+  <li><strong>CEO report.</strong> A short narrative: what changed, what is working, what isn't, and what management needs from the board.</li>
+  <li><strong>Financials and KPIs.</strong> Profit and loss, cash and the key metrics, against budget and last year, with variance commentary.</li>
+  <li><strong>Risk register.</strong> The top risks with owners, likelihood, impact, mitigations and what moved since last time.</li>
+  <li><strong>Decisions needed.</strong> One paper per decision, with the options, a recommendation, the cost and the risks.</li>
+  <li><strong>Committee reports.</strong> Audit, remuneration or compliance, where you have them.</li>
+</ul>
+<p>AI helps with each of these differently. It drafts the narrative parts, checks the numeric parts and structures the governance parts (agenda, minutes, action log). It should never originate a number or a recommendation. A simple test: if a director asks "who stands behind this?", the answer must be a named person, not a tool.</p>
+<p>It also matters <em>when</em> you bring AI in. Writing in <a href="https://www.nacdonline.org/all-governance/governance-resources/directorship-magazine/online-exclusives/2024/q4-2024/the-value-of-ai-in-writing-board-packs/">NACD Directorship</a>, Niamh Corbett of Board Intelligence argues that AI is most valuable while papers are being written, steering authors around common mistakes such as skipping risks or looking only backwards, rather than summarising finished packs.</p>
+
+<h2 id="where-ai-helps">Where does AI help most in board meeting preparation?</h2>
+<p>Boards are already experimenting. The <a href="https://www.diligent.com/resources/blog/dci-board-ai-use-2026">Diligent Institute's June 2026 Director Confidence Index</a> found that 82 percent of the 104 US public company directors surveyed had used generative AI in their board work, up from 66 percent in September 2025, and roughly 30 percent had used it to summarise board books or meeting materials. Here are the four jobs where board pack AI earns its place.</p>
+
+<h3>1. Summarising long pre-reads</h3>
+<p>Long departmental, customer or legal reports can become one-page briefs that show where to spend your reading time. The catch is accuracy: Corbett warns that a summary can misstate key points, and that the only way to be sure is to read the whole report. Use summaries to triage, have each paper's owner confirm them, and read decision papers in full.</p>
+<p class="prompt-label">Example prompt: summarise a pre-read</p>
+<pre><code>Summarise the attached report in under 250 words for non-executive
+directors of a [industry] company. Structure: (1) the three points that
+matter most, (2) any decision the board is asked to make, (3) risks and
+open questions. Quote page numbers for every claim. If the report does not
+say something, write "not stated" rather than guessing.</code></pre>
+
+<h3>2. Drafting variance commentary</h3>
+<p>Variance commentary explains why actuals differ from budget or last year. Give the AI your final, closed numbers, the reasons you already know and a fixed format. Never ask it to explain a variance it knows nothing about: it will invent a plausible reason.</p>
+<p class="prompt-label">Example prompt: variance commentary</p>
+<pre><code>Here are our Q4 actuals, budget and prior year: [paste table].
+Known reasons: [list them]. Write board-ready variance commentary. For each
+line more than [5]% off budget: one sentence on the gap, one on the cause
+(use only the reasons I gave), one on what happens next. Flag any variance
+I have not explained as "reason needed from finance".</code></pre>
+
+<h3>3. Building a one-page dashboard narrative</h3>
+<p>Directors read the first page most carefully. A good dashboard page shows five to eight KPIs with a status and a few sentences on what they mean together. AI is good at that synthesis once the figures are final.</p>
+<p class="prompt-label">Example prompt: dashboard narrative</p>
+<pre><code>Using these KPIs, targets and last quarter's values: [paste], give each
+KPI a status (on track / watch / off track) using my thresholds:
+[thresholds]. Then write a 120-word summary: the overall picture, the one
+metric that needs the board's attention and the decision it links to.
+No "strong" or "healthy" without a number behind it.</code></pre>
+
+<h3>4. Cross-checking the numbers</h3>
+<p>Few board moments are worse than a director spotting that revenue on page 3 doesn't match page 17. Paste the figures quoted in each paper and ask for every mismatch. Treat the flags as leads to check against your accounting system; AI can miscount too.</p>
+<p class="prompt-label">Example prompt: cross-check figures</p>
+<pre><code>Below are the figures quoted in the CEO report, the finance pack and the
+two decision papers: [paste]. List every figure that appears in more than one
+paper with a different value, period or unit. Output a table: figure,
+paper A value, paper B value, likely cause. Do not correct anything.</code></pre>
+
+<h2 id="director-questions">How can AI help you rehearse for tough director questions?</h2>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1068" alt="Team around a long table watching a colleague present" loading="lazy" decoding="async"><figcaption>Rehearse the hard questions out loud before the real meeting. Photo: <a href="https://unsplash.com/@wocintechchat?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Christina @ wocintechchat.com</a> on <a href="https://unsplash.com/?utm_source=getservices&amp;utm_medium=referral" rel="noopener">Unsplash</a></figcaption></figure>
+<p>Good directors ask the question you hoped they wouldn't. AI is a useful sparring partner for finding those questions first. Ask it to read the pack as three different directors would, rank their likely questions and show where you don't yet have the data to answer.</p>
+<p class="prompt-label">Example prompt: anticipate and rehearse</p>
+<pre><code>Read this board pack as three directors: (a) a sceptical chair focused on
+strategy and accountability, (b) an independent director with a CFO
+background, (c) an investor director focused on cash and growth.
+List the 15 questions they are most likely to ask, ranked. For each: the
+evidence in the pack that answers it, and what is missing. Then ask me the
+top five one at a time and critique my answers for clarity and candour.</code></pre>
+<p>Rehearse the top answers out loud with a colleague, and don't memorise AI-written answers: directors want your judgement, and a script shows quickly under a follow-up question.</p>
+
+<h2 id="cross-check">Why ask two AI engines, and where does BLACK fit?</h2>
+<p>A single AI model can be fluent and wrong at once. A second, independent engine is cheap, and where the two disagree tells you exactly where to look. With any tools:</p>
+<ol>
+  <li><strong>Write one brief</strong> with the facts, figures and the output you want.</li>
+  <li><strong>Send the identical brief to two engines</strong> from different providers.</li>
+  <li><strong>List where they agree and differ</strong> on facts, numbers and recommendations.</li>
+  <li><strong>Resolve every disagreement at the source</strong>: the ledger, the contract or the paper's owner.</li>
+  <li><strong>Keep the verified version</strong> and note what changed.</li>
+</ol>
+<p><a href="/">BLACK</a>, the executive edition of GetServices.ai, builds that habit into one console. Its router, <a href="/rambo/">RAMBO (Request Analysis &amp; Model Brokering Orchestrator)</a>, reads each brief, decides what kind of task it is and sends it to the best-suited of five live <a href="/engines/">engines</a>: Claude, GPT, Gemini, Perplexity and Grok. If one is slow or fails, RAMBO moves to the next and shows the switch in the console.</p>
+<p>Three features matter most for board work:</p>
+<ul>
+  <li><strong>Executive Mode</strong> runs up to three engines in parallel. Claude writes one synthesis and flags where the engines disagree, and every candidate answer and the routing trail stay available. That is the two-engine check above, done in one step.</li>
+  <li><strong>Ask a specific engine.</strong> Name it in your brief, for example "What does Gemini think?", and RAMBO sends the brief to that engine first.</li>
+  <li><strong>The <a href="/engines/#docs">Docs Analyst</a></strong> answers from an attached Excel or CSV file. BLACK reads the file in your browser, adds a compact data summary to your brief and routes it to Gemini first; the file itself is not stored on BLACK's servers.</li>
+</ul>
+<p>The <a href="/use-cases/">use cases page</a> lists the AI board report first, with a brief you can adapt: "Draft a one-page Q4 board update from these figures, with risks and the three decisions we need." BLACK Calendar can also schedule your pack review with the CFO; nothing is saved until you confirm. New to the platform? The <a href="/blog/getservices-ai-studio-black-guide/">complete BLACK guide</a> explains how it fits with GetServices.ai and AI Studio.</p>
+
+<section class="cta" aria-label="Try BLACK">
+  <h3>Try it on your next board brief</h3>
+  <p>Sign in with Google or your GetServices account; new accounts get 50 free credits. An Executive brief, with up to three engines and a synthesis, uses 3 credits.</p>
+  <div class="cta-buttons">
+    <a class="btn btn-gold" href="/?unlock=1">Unlock BLACK</a>
+    <a class="btn btn-ghost" href="/pricing/">How credits work</a>
+  </div>
+</section>
+
+<h2 id="minutes">Can AI write board meeting minutes?</h2>
+<p>AI can draft good minutes, but minutes are the formal record of what the board decided and why. In the UK, for example, <a href="https://legislation.gov.uk/ukpga/2006/46/section/248">section 248 of the Companies Act 2006</a> says every company must record minutes of all proceedings at directors' meetings and keep them for at least ten years. Rules differ by country and state, so confirm yours with your company secretary or lawyer.</p>
+<p>Recording tools raise their own questions. In a May 2026 <a href="https://www.nacdonline.org/all-governance/governance-resources/directorship-magazine/online-exclusives/2026/q2-2026/ai-board-minutes/">NACD Directorship article</a>, lawyer and board member Ruby Philip-Katyal recommends a formal policy on AI-generated minutes, covering consent and when the tool should be used. She advises removing AI-enabled devices from legal or sensitive discussions to protect privilege, and notes that automated transcription may discourage directors from challenging management.</p>
+<p>A lower-risk pattern for AI meeting minutes for boards:</p>
+<ul>
+  <li>The company secretary takes notes, or uses a tool the board has approved.</li>
+  <li>AI turns the notes into a draft by agenda item: decision, main discussion points, conflicts declared, actions.</li>
+  <li>The secretary and chair review it; the board approves it at the next meeting.</li>
+  <li>AI pulls the actions into the action log, each with an owner and due date.</li>
+</ul>
+<p class="prompt-label">Example prompt: draft minutes and action log</p>
+<pre><code>Turn these meeting notes into draft board minutes: [paste notes].
+Follow the agenda order: [paste agenda]. For each item record: decision
+taken (or "no decision"), a neutral two-to-four sentence summary of the
+discussion, any conflicts declared, and actions. Do not attribute views to
+named directors unless my notes do. Mark anything unclear as [CHECK].
+Then produce an action log table: action, owner, due date, status.</code></pre>
+
+<h2 id="never-delegate">What should you never delegate to AI?</h2>
+<p>Three things stay with people, however good the tools get:</p>
+<ul>
+  <li><strong>Judgement.</strong> Recommendations and decisions belong to management and the board. AI can lay out options; it cannot own the outcome.</li>
+  <li><strong>Final sign-off on numbers.</strong> Every figure should trace to your accounting system and be signed off by the CFO or finance lead.</li>
+  <li><strong>Legal and governance decisions.</strong> The board's powers, conflicts of interest and what the minutes must record belong to your company secretary and lawyers.</li>
+</ul>
+<p>BLACK's own <a href="/terms/">terms</a> make the same point: answers come from third-party AI engines, can be wrong, and are not financial, legal or tax advice. Here is how the common tasks compare:</p>
+<div class="table-wrap">
+<table>
+  <caption>AI tasks in board preparation: risk and the human check each needs (author's guidance)</caption>
+  <thead><tr><th scope="col">AI task</th><th scope="col">Risk</th><th scope="col">Human check</th></tr></thead>
+  <tbody>
+    <tr><td>Summarising long pre-reads</td><td>Medium: may drop or misstate points</td><td>Paper owner confirms; directors read decision papers in full</td></tr>
+    <tr><td>Drafting variance commentary</td><td>Medium: may invent causes</td><td>CFO checks every number and reason</td></tr>
+    <tr><td>One-page dashboard narrative</td><td>Medium: tone can drift from the facts</td><td>CEO edits for accuracy and candour</td></tr>
+    <tr><td>Anticipating director questions</td><td>Low</td><td>Executive team decides which answers are true</td></tr>
+    <tr><td>Cross-checking figures between papers</td><td>Low to medium: can miss or miscount</td><td>Finance verifies flags against the ledger</td></tr>
+    <tr><td>Market and competitor context</td><td>Medium: sources can be out of date</td><td>Open and check each cited source</td></tr>
+    <tr><td>Drafting minutes from notes</td><td>High: this is the legal record</td><td>Company secretary and chair review; board approves</td></tr>
+    <tr><td>Making the decision</td><td>Not delegated</td><td>The board</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="confidentiality">How do you keep board papers confidential when using AI?</h2>
+<p>This is where most boards are behind. In the same Diligent Institute survey, 49 percent of directors had heard of board members using publicly available or consumer AI tools for board work, 54 percent said their company had no guidance on directors' AI use, and only 6 percent reported a formal board-specific policy.</p>
+<h3>Consumer plans and business plans are not the same</h3>
+<p>OpenAI's <a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-">help centre</a> says it may use consumer ChatGPT content to train its models unless you turn off "Improve the model for everyone" in Data controls; its <a href="https://openai.com/business-data/">business data page</a> says business data isn't used for training by default, and qualifying organisations can set retention. Anthropic's <a href="https://anthropic.com/news/updates-to-our-consumer-terms">August 2025 consumer terms update</a> lets Claude Free, Pro and Max users choose whether chats train its models (data is kept five years if they allow it, 30 days if not) and excludes commercial products such as Claude for Work and the API. Terms change, so check yours before a board paper goes in.</p>
+<h3>NDAs, inside information and personal data</h3>
+<p>Board packs often hold information that isn't yours alone to share, such as a counterparty's figures under an NDA or personal data. Read the NDA or ask counsel before it goes into any third-party tool. If your shares are publicly traded, board papers can contain material nonpublic information; <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading">Investor.gov</a> notes that trading on it in breach of a duty of trust, or "tipping" it, can be illegal. Treat every AI tool as an outside party under your insider-information policy.</p>
+<h3>Practical rules for your board</h3>
+<ul>
+  <li>Use only company-approved AI tools, on business plans, never personal accounts.</li>
+  <li>Share the minimum: code names for deals, ranges where exact figures aren't needed, no personal data.</li>
+  <li>Check retention and training settings, and log what was shared where.</li>
+  <li>Write a one-page board AI policy. The voluntary <a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a> (Govern, Map, Measure, Manage) and its July 2024 <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">Generative AI Profile</a> give you a structure. The <a href="https://www.iod.com/resources/business-advice/ai-governance-in-the-boardroom/">Institute of Directors</a> calls AI "fast becoming a strategic, operational, and legal concern for every board."</li>
+</ul>
+<p>The same rules apply to BLACK. Its <a href="/privacy/">privacy page</a> says briefs are passed to the AI providers (Anthropic, OpenAI, Google, Perplexity and xAI), each under its own terms, and that BLACK's gateway doesn't save briefs or answers to a database.</p>
+
+<h2 id="timeline">What does a 7-day board prep timeline look like?</h2>
+<p>An example for a meeting on day 0; shift it to fit your reporting calendar.</p>
+<div class="table-wrap">
+<table>
+  <caption>Example 7-day board preparation timeline with AI</caption>
+  <thead><tr><th scope="col">Day</th><th scope="col">Human work</th><th scope="col">Where AI helps</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Day 7</th><td>Chair and CEO agree the agenda and decisions needed; paper owners briefed</td><td>Draft the agenda from the forward plan and open actions</td></tr>
+    <tr><th scope="row">Day 6</th><td>Reports and data collected from each function</td><td>One-page summaries of long reports for triage</td></tr>
+    <tr><th scope="row">Day 5</th><td>CFO closes and signs off the numbers</td><td>Draft variance commentary from the final figures</td></tr>
+    <tr><th scope="row">Day 4</th><td>CEO writes the report; risk register updated</td><td>Dashboard narrative; second engine critiques the draft</td></tr>
+    <tr><th scope="row">Day 3</th><td>Company secretary assembles the pack; legal review</td><td>Cross-check figures across papers</td></tr>
+    <tr><th scope="row">Day 2</th><td>Pack sent to directors</td><td>Generate likely director questions</td></tr>
+    <tr><th scope="row">Day 1</th><td>Rehearsal; minutes template and action log ready</td><td>Mock Q&amp;A; draft minutes skeleton from the agenda</td></tr>
+  </tbody>
+</table>
+</div>
+<h3>Pre-meeting checklist</h3>
+<ul>
+  <li>Every number in the pack traces to the accounting system and is signed off by finance.</li>
+  <li>Each decision paper states the decision, options, recommendation, cost and risks on page one.</li>
+  <li>Figures match across the CEO report, financials and decision papers.</li>
+  <li>AI-drafted sections have been read and owned by a named author.</li>
+  <li>No unapproved AI tool has seen confidential, personal or inside information.</li>
+  <li>The top ten likely director questions have rehearsed answers.</li>
+</ul>
+<h3>Common mistakes to avoid</h3>
+<ul>
+  <li><strong>Letting AI explain variances it knows nothing about.</strong> Give it the reasons or let it flag the gap.</li>
+  <li><strong>Pasting the whole pack into a personal chatbot account.</strong> Use approved tools and share the minimum.</li>
+  <li><strong>Trusting a summary of a decision paper.</strong> Summaries help with triage; decisions need the full paper.</li>
+  <li><strong>Polishing away bad news.</strong> Ask AI to make writing clearer, not rosier. Boards need candour.</li>
+  <li><strong>Recording sensitive sessions by default.</strong> Agree a minutes policy first.</li>
+</ul>
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+  <details open><summary>Can AI prepare a board pack on its own?</summary><p>No. AI can draft summaries, commentary, the dashboard narrative and minutes, and check figures between papers. But every number must come from your own systems and be signed off by finance, and every recommendation must belong to a named person.</p></details>
+  <details><summary>Is it safe to put board papers into ChatGPT or Claude?</summary><p>It depends on the plan. Consumer accounts may use chats for training unless you opt out, while OpenAI and Anthropic say business products are not used for training by default. Use only company-approved tools, share the minimum and check current terms.</p></details>
+  <details><summary>Can AI take minutes in a board meeting?</summary><p>AI can turn the secretary's notes into draft minutes and an action log. Agree a board policy before using any recording tool, switch AI devices off for privileged discussions, and have the secretary and chair review every draft before the board approves it.</p></details>
+  <details><summary>What is the best AI for board meeting preparation?</summary><p>No single model is best at everything, so send the same brief to two engines and compare. BLACK automates this: RAMBO routes each brief to the best-suited of Claude, GPT, Gemini, Perplexity and Grok, and Executive Mode compares up to three engines and flags disagreements.</p></details>
+  <details><summary>How much does BLACK cost for board preparation?</summary><p>New accounts get 50 free credits. A Fast or Smart brief uses 1 credit, Deep 2 and Executive 3; failed briefs are free. Starter and Pro plans, and Enterprise on request, are on the BLACK pricing page.</p></details>
+  <details><summary>Does BLACK store my board papers?</summary><p>BLACK's privacy page says briefs are passed to the AI providers to produce answers, under each provider's terms, and the gateway does not save briefs or answers to a database. Attached Excel or CSV files are read in your browser; only a compact summary is sent.</p></details>
+</div>
+
+<section class="cta" aria-label="Get started">
+  <h2>Prepare your next board meeting with BLACK</h2>
+  <p>Draft the pack, compare engines on the numbers that matter and rehearse the hard questions in one console. Start with 50 free credits, or talk it through with the team first.</p>
+  <div class="cta-buttons">
+    <a class="btn btn-gold" href="/?unlock=1">Unlock BLACK</a>
+    <a class="btn btn-ghost" href="https://getservices.ai/schedule">Book a private call</a>
+    <a class="btn btn-ghost" href="/pricing/">See pricing</a>
+  </div>
+  <p class="help-note" style="margin-top:16px;text-align:left">Help: BLACK uses your <a href="https://getservices.ai/">GetServices.ai</a> account, the same login as <a href="https://studio.getservices.ai/">AI Studio</a>. See <a href="/pricing/#how">how to start</a>, or read more on the <a href="/blog/">BLACK blog</a>.</p>
+</section>
+
+<h2 id="sources">Sources</h2>
+<p>External sources checked December 2026. BLACK details come from its <a href="/use-cases/">use cases</a>, <a href="/engines/">engines</a>, <a href="/rambo/">RAMBO</a>, <a href="/pricing/">pricing</a>, <a href="/privacy/">privacy</a> and <a href="/terms/">terms</a> pages.</p>
+<ol class="sources">
+  <li>Diligent Institute, "Board AI use rises: Director Confidence Index June 2026," June 17, 2026. <a href="https://www.diligent.com/resources/blog/dci-board-ai-use-2026">diligent.com</a></li>
+  <li>Niamh Corbett, "The Value of AI in Writing Board Packs," NACD Directorship, November 5, 2024. <a href="https://www.nacdonline.org/all-governance/governance-resources/directorship-magazine/online-exclusives/2024/q4-2024/the-value-of-ai-in-writing-board-packs/">nacdonline.org</a></li>
+  <li>Ruby Philip-Katyal, "Establishing Oversight of AI-Generated Board Minutes," NACD Directorship, May 14, 2026. <a href="https://www.nacdonline.org/all-governance/governance-resources/directorship-magazine/online-exclusives/2026/q2-2026/ai-board-minutes/">nacdonline.org</a></li>
+  <li>NIST, "AI Risk Management Framework." <a href="https://www.nist.gov/itl/ai-risk-management-framework">nist.gov</a></li>
+  <li>NIST, "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile" (NIST AI 600-1), July 26, 2024. <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">nist.gov</a></li>
+  <li>Institute of Directors, "AI governance in the boardroom." <a href="https://www.iod.com/resources/business-advice/ai-governance-in-the-boardroom/">iod.com</a></li>
+  <li>OpenAI, "Business data privacy, security, and compliance." <a href="https://openai.com/business-data/">openai.com</a></li>
+  <li>OpenAI Help Center, "How your data is used to improve model performance." <a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-">help.openai.com</a></li>
+  <li>Anthropic, updates to consumer terms and privacy policy, August 28, 2025. <a href="https://anthropic.com/news/updates-to-our-consumer-terms">anthropic.com</a></li>
+  <li>Investor.gov (US SEC), "Insider Trading" glossary entry. <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/insider-trading">investor.gov</a></li>
+  <li>UK Companies Act 2006, section 248, "Minutes of directors' meetings." <a href="https://legislation.gov.uk/ukpga/2006/46/section/248">legislation.gov.uk</a></li>
+</ol>
+
+    </div>
+  </article>
+</main>
+<footer class="site">
+  BLACK<svg width="1em" height="1em" class="bk-logo bk-logo-sm" viewBox="0 0 64 64" role="img" aria-label="GetServices.ai"><defs><linearGradient id="bk-gold-foot" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="64" y2="64"><stop offset="0" stop-color="#fff4c8"/><stop offset=".45" stop-color="#e3c46b"/><stop offset="1" stop-color="#9a7414"/></linearGradient></defs><g stroke="url(#bk-gold-foot)" stroke-width="3.37"><line x1="32" y1="23.67" x2="32" y2="7.51"/><line x1="39.21" y1="27.84" x2="53.21" y2="19.76"/><line x1="39.21" y1="36.16" x2="53.21" y2="44.24"/><line x1="32" y1="40.33" x2="32" y2="56.49"/><line x1="24.79" y1="36.16" x2="10.79" y2="44.24"/><line x1="24.79" y1="27.84" x2="10.79" y2="19.76"/></g><g fill="url(#bk-gold-foot)"><circle cx="32" cy="7.51" r="5.51"/><circle cx="53.21" cy="19.76" r="5.51"/><circle cx="53.21" cy="44.24" r="5.51"/><circle cx="32" cy="56.49" r="5.51"/><circle cx="10.79" cy="44.24" r="5.51"/><circle cx="10.79" cy="19.76" r="5.51"/><path fill-rule="evenodd" d="M32,21.59 L41.01,26.8 L41.01,37.2 L32,42.41 L22.99,37.2 L22.99,26.8 Z M32,27.1 L36.24,29.55 L36.24,34.45 L32,36.9 L27.76,34.45 L27.76,29.55 Z"/></g></svg> · Premium Executive Intelligence · <a href="https://getservices.ai">GetServices.ai</a> · <a href="https://studio.getservices.ai">AI Studio</a> · <a href="/blog/">Blog</a>
+</footer>
+</body>
+</html>
